@@ -2,6 +2,7 @@
 
 import { Breadcrumb, Layout, theme } from 'antd';
 import type React from 'react';
+import { BinancePriceTicker } from './BinancePriceTicker';
 
 const { Content } = Layout;
 
@@ -24,7 +25,7 @@ function HomePage(): React.ReactElement {
           borderRadius: borderRadiusLG
         }}
       >
-        Content
+        <BinancePriceTicker />
       </div>
     </Content>
   );
