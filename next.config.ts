@@ -5,6 +5,7 @@ import type { NextConfig } from 'next';
 const isProd = process.env.NEXT_PUBLIC_APP_ENV === PROD_ENV;
 const baseConfig: NextConfig = {
   reactStrictMode: true,
+  reactCompiler: true,
   images: {
     minimumCacheTTL: 3600,
     remotePatterns: [
