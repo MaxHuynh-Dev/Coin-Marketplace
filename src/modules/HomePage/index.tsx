@@ -1,20 +1,32 @@
 'use client';
 
-import { useGSAP } from '@gsap/react';
-import { Button } from 'antd';
-import gsap from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { Breadcrumb, Layout, theme } from 'antd';
 import type React from 'react';
-import { useRef } from 'react';
 
-// Register GSAP ScrollTrigger
-gsap.registerPlugin(ScrollTrigger);
+const { Content } = Layout;
 
 function HomePage(): React.ReactElement {
+  const {
+    token: { colorBgContainer, borderRadiusLG }
+  } = theme.useToken();
+
   return (
-    <div>
-      <Button type="primary">Button</Button>
-    </div>
+    <Content style={{ padding: '0 48px' }}>
+      <Breadcrumb
+        style={{ margin: '16px 0' }}
+        items={[{ title: 'Home' }, { title: 'List' }, { title: 'App' }]}
+      />
+      <div
+        style={{
+          background: colorBgContainer,
+          minHeight: 280,
+          padding: 24,
+          borderRadius: borderRadiusLG
+        }}
+      >
+        Content
+      </div>
+    </Content>
   );
 }
 
