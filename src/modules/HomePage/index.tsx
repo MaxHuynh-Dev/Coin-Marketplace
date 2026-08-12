@@ -12,7 +12,7 @@ gsap.registerPlugin(ScrollTrigger);
 
 function HomePage(): React.ReactElement {
   return (
-    <div className="relative min-h-screen overflow-x-clip bg-[#05040a] text-zinc-100">
+    <div>
       <Button type="primary">Button</Button>
     </div>
   );
